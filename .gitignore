@@ -1,0 +1,31 @@
+# Local scans, processed arrays, model weights and regenerated figures
+/data/
+/cache/
+/runs/
+/outputs/
+*.zip
+*.pt
+*.pth
+*.npz
+*.npy
+*.mhd
+*.raw
+*.nii*
+*.dcm
+*.stl
+*.mp4
+*.mov
+*.log
+
+# Python and local settings
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
